@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            
+        }
+    </style>
+</head>
+<body>
+<div class="card" data-color="blue"></div>
+ <div class="card" data-color="red"></div>
+ <div class="card" data-color="green"></div>
+ <div class="card" data-color="yellow"></div>
+ <div class="card" data-color="orange"></div>
+
+    <script>
+        const allItems=document.querySelectorAll("div");
+        console.log(allItems);
+        for(let i=0;i<allItems.length;i++){
+            allItems[i].addEventListener('dblclick',function(e){
+                const color=e.target.dataset.color;
+                e.target.classList.add(color);
+            })
+        }
+    </script>
+</body>
+</html>

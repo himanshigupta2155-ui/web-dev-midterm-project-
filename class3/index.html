@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="script.js"/>
+
+</head>
+
+<body>
+    <div class="tool-box">
+        <!--Heading and Logo-->
+        <div class="Brand-Section">
+            <h2 class="Brand-Title">TaskFlow<i class="fa-solid fa-list-ul"></i></h2>
+
+        </div>
+
+        <!--Filter-->
+        <!--Buttons-->
+
+        <div class="toolbox-priority-colors">
+            <span class="filter-label">Filter by Priority</span>
+            <div class="color-filter">
+                <div class="lightpink color"></div>
+                <div class="lightblue color"></div>
+                <div class="lightgreen color"></div>
+                <div class="yellow color"></div>
+            </div>
+        </div>
+        <!--Buttons Section-->
+        <div class="action-buttons">
+            <div class="add-btn" title="Add new Task">
+                <i class="fa-solid fa-plus"></i>
+                <span class="btn-text">Add</span>
+            </div>
+            <div class="delete" title="Delete Mode">
+                <i class="fa-solid fa-trash"></i>
+                <span class="btn-text">Delete</span>
+            </div>
+        </div>
+    </div>
+     <div class="main-cont">
+        <!-- <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"><i class="fa-solid fa-lock"></i></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>
+        <div class="ticket-cont">
+            <div class="ticket-color"></div>
+            <div class="ticket-ID"></div>
+            <div class="ticket-task"></div>
+            <div class="ticket-lock"></div>
+        </div>  -->
+    </div>
+     <div class="modal-cont">
+        <div class="modal-header">
+            <h2>Create new task</h2>
+            <p>Enter your task details and select a priority level</p>
+        </div>
+        <textarea class="textholder-cont" placeholder="Enter your task details..."></textarea>
+        <div class="priority-colors-container">
+            <span class="priority-labels">Select Priority:</span>
+            <div class="priority-grid">
+                <div class="lightpink priority-color active" title="Higher Priority">
+                    <span>H</span>
+                </div>
+                <div class="lightgreen priority-color active" title="Medium Priority">
+                    <span>M</span>
+                </div>
+                <div class="lightblue priority-color active" title="Lower Priority">
+                    <span>L</span>
+                </div>
+                <div class="black priority-color " title="Critical Priority">
+                    <span>Cspan>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <small>Press<kbd>Shift</kbd>to create task</small>
+            </div>
+        </div> 
+    </div>
+</body>
+
+</html>

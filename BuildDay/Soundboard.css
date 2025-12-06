@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #111;
+  color: #fff;
+  margin: 0;
+  padding: 50px;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.buttons button {
+  font-size: 18px;
+  padding: 12px 25px;
+  margin: 10px;
+  background: #444;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.buttons button:hover {
+  background: #666;
+  transform: scale(1.05);
+}
+
+.controls {
+  margin-top: 30px;
+}
+
+#mute  {
+  margin-left: 15px;
+  padding: 8px 18px;
+  background: beige;
+}
+
+#stop  {
+  margin-left: 15px;
+  padding: 8px 18px;
+  background: #d63031;
+}
+
+#mute:hover {
+  background: #ff7675;
+}
